@@ -11,13 +11,13 @@ const char *yearNames[YEARS] = {"2025", "2026"};
 const char *branchNames[BRANCHES] = {"Jaipur", "Delhi", "Mumbai"};
 const char *productNames[PRODUCTS] = {"Laptop", "Mobile", "Tablet"};
 
-/* 4D Array */
+
 int sales4D[REGIONS][YEARS][BRANCHES][PRODUCTS] = {0};
 
-/* 3D Array */
+
 int sales3D[YEARS][BRANCHES][PRODUCTS] = {0};
 
-/* 2D Array */
+
 int sales2D[BRANCHES][PRODUCTS] = {0};
 
 void rebuildSummaryArrays(void)
